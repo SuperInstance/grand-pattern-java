@@ -5,7 +5,7 @@ import static org.junit.Assert.*;
 
 import java.util.List;
 
-public class AllTests {
+public class GrandPatternTest {
 
     // === Vibe Tests (1-5) ===
 
